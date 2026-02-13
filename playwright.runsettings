@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RunSettings>
+  <RunConfiguration>
+    <EnvironmentVariables>
+      <API_BASE_URL>https://dummyjson.com</API_BASE_URL>
+      <!-- Set to true to enable automatic retry on transient failures -->
+      <ENABLE_RETRY>true</ENABLE_RETRY>
+    </EnvironmentVariables>
+  </RunConfiguration>
+  <NUnit>
+    <NumberOfTestWorkers>1</NumberOfTestWorkers>
+  </NUnit>
+</RunSettings>
