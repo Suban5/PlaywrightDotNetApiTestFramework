@@ -1,4 +1,4 @@
-# PlaywrightApiTest
+# PlaywrightDotNetApiTestFramework
 
 A robust, production-ready API testing framework built with [Playwright for .NET](https://playwright.dev/dotnet/) and NUnit. This project demonstrates best practices for API testing, including authentication handling, retry policies, strongly-typed response models, and comprehensive test organization.
 
@@ -10,7 +10,7 @@ A robust, production-ready API testing framework built with [Playwright for .NET
 
 ## Description
 
-**PlaywrightApiTest** is a .NET 8.0 API testing framework that leverages Playwright's powerful `APIRequestContext` for HTTP operations. Originally converted from a Postman collection, this project tests the [DummyJSON API](https://dummyjson.com/) and serves as a template for building scalable API test suites.
+**PlaywrightDotNetApiTestFramework** is a .NET 8.0 API testing framework that leverages Playwright's powerful `APIRequestContext` for HTTP operations. Originally converted from a Postman collection, this project tests the [DummyJSON API](https://dummyjson.com/) and serves as a template for building scalable API test suites.
 
 ### Key Features
 
@@ -25,7 +25,7 @@ A robust, production-ready API testing framework built with [Playwright for .NET
 ### Project Structure
 
 ```
-PlaywrightApiTest/
+PlaywrightDotNetApiTestFramework/
 ├── Constants/
 │   └── Endpoints.cs          # Centralized API endpoint definitions
 ├── Models/
@@ -57,8 +57,8 @@ PlaywrightApiTest/
 ### Step 1: Clone the Repository
 
 ```powershell
-git clone https://github.com/your-org/PlaywrightApiTest.git
-cd PlaywrightApiTest
+git clone https://github.com/Suban5/PlaywrightDotNetApiTestFramework.git
+cd PlaywrightDotNetApiTestFramework
 ```
 
 ### Step 2: Restore NuGet Packages
@@ -205,7 +205,7 @@ We welcome contributions from the community! Here's how you can help:
 1. **Fork the repository** on GitHub
 2. **Clone your fork** locally:
    ```powershell
-   git clone https://github.com/your-username/PlaywrightApiTest.git
+    git clone https://github.com/your-username/PlaywrightDotNetApiTestFramework.git
    ```
 3. **Create a feature branch:**
    ```powershell
@@ -251,7 +251,7 @@ This project is licensed under the **MIT License**.
 ```
 MIT License
 
-Copyright (c) 2026 PlaywrightApiTest Contributors
+Copyright (c) 2026 PlaywrightDotNetApiTestFramework Contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
